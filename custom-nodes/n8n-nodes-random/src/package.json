@@ -1,0 +1,25 @@
+{
+  "name": "n8n-nodes-random",
+  "version": "1.0.0",
+  "description": "Custom n8n node to generate true random numbers using Random.org",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "nodes": [
+      "dist/nodes/Random/Random.node.js"
+    ]
+  },
+  "author": "Luiz Henrique Magalhães",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "n8n-workflow": "1.16.0",
+    "typescript": "~5.2.2"
+  }
+}

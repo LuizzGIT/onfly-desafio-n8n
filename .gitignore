@@ -1,0 +1,12 @@
+# Ignorar a pasta de dependências do Node.js
+node_modules/
+
+# Ignorar o arquivo de variáveis de ambiente (segredos)
+.env
+
+# Ignorar a pasta de build (código compilado)
+dist/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
